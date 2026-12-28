@@ -1,0 +1,10 @@
+{
+  "step": "T4",
+  "field": "selected",
+  "expected": [
+    15
+  ],
+  "actual": [
+    10
+  ]
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff6e9">
+<title>合照征集投票 · 松果里社区</title>
+<style>
+@@css@@
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="brand"><svg width="36" height="39" viewBox="0 0 40 42" aria-hidden="true"><path fill="#ab313a" d="M4 20Q4 5 20 5T36 20Q34 34 20 40Q6 34 4 20"/><path d="M8 12L20 23L32 12M5 20L20 32L35 20M20 5V0" stroke="#fff4dc" stroke-width="3" fill="none"/><path d="M19 8Q12 7 12 1Q20 1 19 8M20 8Q23 0 32 0Q31 8 20 8" fill="#397056"/></svg>松果里社区</div>
+ <span>社区论坛　 /　 相册共建</span>
+ <b>议题 028</b>
+</header>
+<main>
+ <article class="ballot">
+  <div class="thread">
+   <div class="meta"><i aria-hidden="true">松</i><b>松子小组</b><span>版主</span><small>5 月 18 日发布</small></div>
+   <h1>合照征集投票</h1>
+   <p>这张湖边的春游合照，要收进我们的社区相册吗？</p>
+   <figure><button id="enlarge" aria-label="放大查看春游合照">@@art@@<span><svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><path d="M2 7V2H7M11 2H16V7M2 11V16H7M11 16H16V11"/></svg> 放大</span></button>
+   <figcaption>春游日记 <i> / </i> 湖边集合！<b>SPRING　·　05</b></figcaption></figure>
+  </div>
+  <section class="paper" aria-label="表决复核">
+   <div class="stamp" role="status">
+    <div><h2>议题状态</h2><div id="badge"><span id="result"></span></div></div>
+    <div><b id="pct"></b><span>同意比例</span></div>
+   </div>
+   <div id="counts"><b id="yes"></b><b id="no"></b></div>
+   <div class="meter"><div id="bar" aria-hidden="true"></div><span>10 票通过</span></div>
+   <div class="rule"><strong id="state"></strong><span>15 张有效票 · 满 ⅔ 通过</span></div>
+   <div class="choice"><h2>同意票数 <small>（票）</small></h2><button id="reset" type="button"><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 3v5h5M3.5 7.5a7 7 0 1 1 1 6"/></svg> 重置</button></div>
+   <div id="options" role="group" aria-label="同意票数"></div>
+   <p class="notice">版主复核用　·　切换票数预览，不会提交投票</p>
+  </section>
+ </article>
+ <section class="history"><h2>复核记录</h2><ol id="history"></ol></section>
+</main>
+<dialog id="zoom" aria-label="春游合照大图"><div id="photo"></div><button id="close">关闭大图</button></dialog>
+
+<script id="inputs" type="application/json">@@data@@</script>
+<script>
+@@app@@
+</script>
+</body>
+</html>

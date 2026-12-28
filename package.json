@@ -1,0 +1,24 @@
+{
+  "name": "photo-circle",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node reference/tools/build.mjs",
+    "preview": "node reference/tools/serve.mjs",
+    "dev": "npm run build && npm run preview",
+    "test": "node ./rubric/test.mjs all && npm run audit:files",
+    "replay": "node ./rubric/test.mjs replay",
+    "fault": "node ./rubric/test.mjs stale",
+    "fault:key": "node ./rubric/test.mjs key",
+    "fault:reset": "node ./rubric/test.mjs reset",
+    "audit:files": "node ./rubric/audit.mjs",
+    "verify": "node ./verify.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  }
+}

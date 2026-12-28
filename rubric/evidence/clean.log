@@ -1,0 +1,46 @@
+本机干净副本安装、构建与合法及非法输入检查
+v22.22.3
+10.9.8
+
+added 2 packages in 309ms
+
+> photo-circle@1.0.0 build
+> node reference/tools/build.mjs
+
+生成 dist/index.html 和 reference/dist/index.html，内嵌 16 个选项和 SVG
+baseline 构建 0
+changed 构建 0
+restored 构建 0
+复原 true
+改值 false
+缺列退出码 1
+缺列诊断 原始第 2 行 · 缺少 yesVotes
+缺列不留旧产物 false
+重复退出码 1
+重复诊断 原始第 3 行 · 编号重复
+重复不留旧产物 false
+取值超限退出码 1
+取值超限诊断 原始第 1 行 · yesVotes 越界
+取值超限不留旧产物 false
+
+ego lite · ego-browser 2.3.1
+normal 1280 8 null
+stale 1280 4 {"step":"T4","field":"answer","expected":"通过","actual":"继续征集"}
+key 1280 4 {"step":"T4","field":"selected","expected":[15],"actual":[10]}
+reset 1280 8 {"step":"T8","field":"history","expected":["9 票 · 继续征集"],"actual":["9 票 · 继续征集","9 票 · 继续征集"]}
+normal 390 8 null
+stale 390 4 {"step":"T4","field":"answer","expected":"通过","actual":"继续征集"}
+key 390 4 {"step":"T4","field":"selected","expected":[15],"actual":[10]}
+reset 390 8 {"step":"T8","field":"history","expected":["9 票 · 继续征集"],"actual":["9 票 · 继续征集","9 票 · 继续征集"]}
+106 / 106 checks passed
+
+reference 重新安装后运行 npm run dev，子路径页面记录
+ego lite /demo/album/index.html 320 HTTP 200, no horizontal overflow, 10、15、重置 → 通过 → 通过 → 继续征集
+ego lite /demo/album/index.html 360 HTTP 200, no horizontal overflow, 10、15、重置 → 通过 → 通过 → 继续征集
+ego lite /demo/album/index.html 390 HTTP 200, no horizontal overflow, 10、15、重置 → 通过 → 通过 → 继续征集
+ego lite /demo/album/index.html 768 HTTP 200, no horizontal overflow, 10、15、重置 → 通过 → 通过 → 继续征集
+ego lite /demo/album/index.html 791 HTTP 200, no horizontal overflow, 10、15、重置 → 通过 → 通过 → 继续征集
+ego lite /demo/album/index.html 831 HTTP 200, no horizontal overflow, 10、15、重置 → 通过 → 通过 → 继续征集
+ego lite /demo/album/index.html 1024 HTTP 200, no horizontal overflow, 10、15、重置 → 通过 → 通过 → 继续征集
+ego lite /demo/album/index.html 1280 HTTP 200, no horizontal overflow, 10、15、重置 → 通过 → 通过 → 继续征集
+ego lite /demo/album/index.html 1440 HTTP 200, no horizontal overflow, 10、15、重置 → 通过 → 通过 → 继续征集

@@ -1,0 +1,219 @@
+[
+  {
+    "step": "T1",
+    "action": "open",
+    "input": 9,
+    "expected": {
+      "selected": [
+        9
+      ],
+      "answer": "继续征集",
+      "state": "还差 1 票",
+      "history": [
+        "9 票 · 继续征集"
+      ],
+      "detail": {
+        "rows": [
+          "同意 9 票",
+          "不同意 6 票"
+        ],
+        "key": "60%",
+        "marks": [
+          9,
+          6,
+          "open"
+        ]
+      }
+    },
+    "actual": {
+      "selected": [
+        9
+      ],
+      "answer": "继续征集",
+      "state": "还差 1 票",
+      "history": [
+        "9 票 · 继续征集"
+      ],
+      "focus": false,
+      "detail": {
+        "rows": [
+          "同意 9 票",
+          "不同意 6 票"
+        ],
+        "key": "60%",
+        "marks": [
+          9,
+          6,
+          "open"
+        ]
+      }
+    },
+    "faults": [],
+    "shot": "T1.jpg"
+  },
+  {
+    "step": "T2",
+    "action": "click",
+    "input": 10,
+    "expected": {
+      "selected": [
+        10
+      ],
+      "answer": "通过",
+      "state": "刚好达标",
+      "history": [
+        "9 票 · 继续征集",
+        "10 票 · 通过"
+      ],
+      "detail": {
+        "rows": [
+          "同意 10 票",
+          "不同意 5 票"
+        ],
+        "key": "66.7%",
+        "marks": [
+          10,
+          5,
+          "passed"
+        ]
+      }
+    },
+    "actual": {
+      "selected": [
+        10
+      ],
+      "answer": "通过",
+      "state": "刚好达标",
+      "history": [
+        "9 票 · 继续征集",
+        "10 票 · 通过"
+      ],
+      "focus": false,
+      "detail": {
+        "rows": [
+          "同意 10 票",
+          "不同意 5 票"
+        ],
+        "key": "66.7%",
+        "marks": [
+          10,
+          5,
+          "passed"
+        ]
+      }
+    },
+    "faults": [],
+    "shot": "T2.jpg"
+  },
+  {
+    "step": "T3",
+    "action": "click",
+    "input": 10,
+    "expected": {
+      "selected": [
+        10
+      ],
+      "answer": "通过",
+      "state": "刚好达标",
+      "history": [
+        "9 票 · 继续征集",
+        "10 票 · 通过"
+      ],
+      "detail": {
+        "rows": [
+          "同意 10 票",
+          "不同意 5 票"
+        ],
+        "key": "66.7%",
+        "marks": [
+          10,
+          5,
+          "passed"
+        ]
+      }
+    },
+    "actual": {
+      "selected": [
+        10
+      ],
+      "answer": "通过",
+      "state": "刚好达标",
+      "history": [
+        "9 票 · 继续征集",
+        "10 票 · 通过"
+      ],
+      "focus": false,
+      "detail": {
+        "rows": [
+          "同意 10 票",
+          "不同意 5 票"
+        ],
+        "key": "66.7%",
+        "marks": [
+          10,
+          5,
+          "passed"
+        ]
+      }
+    },
+    "faults": [],
+    "shot": "T3.jpg"
+  },
+  {
+    "step": "T4",
+    "action": "Enter",
+    "input": 15,
+    "expected": {
+      "selected": [
+        15
+      ],
+      "answer": "通过",
+      "state": "超过门槛 5 票",
+      "history": [
+        "9 票 · 继续征集",
+        "10 票 · 通过",
+        "15 票 · 通过"
+      ],
+      "detail": {
+        "rows": [
+          "同意 15 票",
+          "不同意 0 票"
+        ],
+        "key": "100%",
+        "marks": [
+          15,
+          0,
+          "passed"
+        ]
+      },
+      "focus": true
+    },
+    "actual": {
+      "selected": [
+        15
+      ],
+      "answer": "继续征集",
+      "state": "超过门槛 5 票",
+      "history": [
+        "9 票 · 继续征集",
+        "10 票 · 通过",
+        "15 票 · 通过"
+      ],
+      "focus": true,
+      "detail": {
+        "rows": [
+          "同意 15 票",
+          "不同意 0 票"
+        ],
+        "key": "100%",
+        "marks": [
+          15,
+          0,
+          "passed"
+        ]
+      }
+    },
+    "faults": [],
+    "shot": "T4.jpg"
+  }
+]

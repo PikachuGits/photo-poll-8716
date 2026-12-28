@@ -1,0 +1,82 @@
+[
+  {
+    "id": "P01",
+    "yesVotes": 0,
+    "initial": false
+  },
+  {
+    "id": "P02",
+    "yesVotes": 1,
+    "initial": false
+  },
+  {
+    "id": "P03",
+    "yesVotes": 2,
+    "initial": false
+  },
+  {
+    "id": "P04",
+    "yesVotes": 3,
+    "initial": false
+  },
+  {
+    "id": "P05",
+    "yesVotes": 4,
+    "initial": false
+  },
+  {
+    "id": "P06",
+    "yesVotes": 5,
+    "initial": false
+  },
+  {
+    "id": "P07",
+    "yesVotes": 6,
+    "initial": false
+  },
+  {
+    "id": "P08",
+    "yesVotes": 7,
+    "initial": false
+  },
+  {
+    "id": "P09",
+    "yesVotes": 8,
+    "initial": false
+  },
+  {
+    "id": "P10",
+    "yesVotes": 9,
+    "initial": true
+  },
+  {
+    "id": "P11",
+    "yesVotes": 10,
+    "initial": false
+  },
+  {
+    "id": "P12",
+    "yesVotes": 11,
+    "initial": false
+  },
+  {
+    "id": "P13",
+    "yesVotes": 12,
+    "initial": false
+  },
+  {
+    "id": "P14",
+    "yesVotes": 13,
+    "initial": false
+  },
+  {
+    "id": "P15",
+    "yesVotes": 14,
+    "initial": false
+  },
+  {
+    "id": "P16",
+    "yesVotes": 15,
+    "initial": false
+  }
+]
